@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sticky Notes Todo</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>📝 Sticky Notes</h1>
+    
+    <div class="top-bar">
+    <button id="themeBtn">🌙 Dark Mode</button>
+</div>
+
+    <div class="notes-container" id="notesContainer">
+
+        <!-- JavaScript will create all notes here -->
+
+    </div>
+
+</div>
+
+<!-- ================= Popup ================= -->
+
+<div class="modal" id="modal">
+
+    <div class="modal-content">
+
+        <h2>New Task</h2>
+
+        <input
+            type="text"
+            id="taskInput"
+            placeholder="What needs to be done?"
+        >
+
+        <div class="modal-buttons">
+
+            <button id="cancelBtn" class="cancel">
+                Cancel
+            </button>
+
+            <button id="addBtn" class="add">
+                Add Task
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
